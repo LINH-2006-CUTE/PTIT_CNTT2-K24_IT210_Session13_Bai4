@@ -16,11 +16,12 @@ public class MedicineController {
 
     @Autowired
     private MedicineRepository medicineRepository;
+
     @GetMapping("/expired")
     public String showExpiredMedicines(Model model) {
         List<Medicine> expiredList = medicineRepository.getExpiredMedicines();
         model.addAttribute("list", expiredList);
-        model.addAttribute("title", "DANH SÁCH THUỐC ");
+        model.addAttribute("title", "DANH SÁCH THUỐC HẾT HẠN");
         return "listMedicines";
     }
 }

@@ -1,12 +1,9 @@
 package spring_boot.session13_it210_bai4.repository.impl;
-
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Repository;
 import spring_boot.session13_it210_bai4.model.Medicine;
-import spring_boot.session13_it210_bai4.repository.impl.MedicineRepository;
-
 import java.util.Date;
 import java.util.List;
 
